@@ -2,3 +2,4 @@ Bilderbeek's
 ProjectChrisWiley
 Richèl
 VCL
+codecov
