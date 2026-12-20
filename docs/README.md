@@ -8,5 +8,4 @@ ProjectChrisWiley is one of [Richèl Bilderbeek's tools](https://richelbilderbee
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/ProjectChrisWiley)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
