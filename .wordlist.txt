@@ -3,3 +3,8 @@ ProjectChrisWiley
 Richèl
 VCL
 codecov
+CI
+GoatCounter
+Zensical
+ID
+GPL
